@@ -6,7 +6,7 @@ function Navbar() {
   const navigate = useNavigate();
 
  
-
+if(!user) return null;
   const handleLogout = () => {
     logout();
     navigate("/login");
